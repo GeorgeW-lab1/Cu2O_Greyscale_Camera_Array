@@ -1496,6 +1496,7 @@
 		(property "Reference" "J1"
 			(at 22 25 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "c8fbbd3e-6cb8-402a-b03c-25b5bb04780b")
 			(effects
 				(font
@@ -8660,6 +8661,7 @@
 		(property "Reference" "J2"
 			(at 55 86 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "f2c5ea65-c709-4059-8201-94ae30071d50")
 			(effects
 				(font
